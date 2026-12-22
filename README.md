@@ -1,70 +1,45 @@
-# 🚀 **![ShipFast Superstore Dashboard](https://lookerstudio.google.com/reporting/38ac88af-3184-45f8-9644-e306854f714d)**  
+# Superstore Sales & Shipping Performance Dashboard
 
-An interactive dashboard for analyzing sales and shipment data of **ShipFast Logistics Superstore** to identify inefficiencies, optimize processes, and improve decision-making.
+**Looker Studio dashboard | Retail and logistics analytics**
 
+An interactive dashboard built around the Superstore dataset to explore sales, profit, regional performance, customer segments, and shipping patterns.
 
----
+## Dashboard
+[Open the Looker Studio dashboard](https://lookerstudio.google.com/reporting/38ac88af-3184-45f8-9644-e306854f714d)
 
-## **📜 Table of Contents**  
+## Repository assets
+| Asset | File |
+|---|---|
+| Source workbook | [sample_-_superstore (1).xlsx](sample_-_superstore%20(1).xlsx) |
+| Project report | [Superstore_Report (1).pdf](Superstore_Report%20(1).pdf) |
 
-- [About the Project](#about-the-project)  
-- [Key Features](#key-features)  
-- [Tools and Technologies](#tools-and-technologies)  
-- [Data Source](#data-source)  
-- [Dashboard Insights](#dashboard-insights)  
----
+## Business questions
+- How do sales and profit vary by region and customer segment?
+- How does shipping mode relate to order volume and shipment timing?
+- Which regions and segments contribute most to the reported sales?
+- Which shipment patterns warrant operational review?
 
-## **📖 About the Project**  
+## Dashboard measures and interpretation
+The earlier project description reports headline sales, profit-margin, regional, customer, and shipping figures. Treat these as dashboard-reported results until they have been recalculated from the workbook and reconciled to the Looker Studio data source. Confirm the workbook's row grain, date range, currency, and shipping-delay definition before presenting the figures as verified.
 
-The ShipFast Superstore Dashboard provides valuable insights into:  
-1. **Sales performance** across regions and segments.  
-2. **Shipment efficiency**, highlighting delays and bottlenecks.  
-3. **Customer behavior**, enabling targeted strategies for retention.  
+## Tools
+- Google Looker Studio for interactive reporting.
+- Microsoft Excel workbook as the available dataset artifact.
+- PDF report for the written project summary.
 
-This dashboard is a decision-making tool for internal and external stakeholders to improve profitability and customer satisfaction.  
+## Current limitations
+- The repository does not contain Python notebooks or SQL scripts.
+- The dashboard data-source configuration and calculated fields are not exported here.
+- The PDF and dashboard should be checked against the workbook before quoting KPIs in a resume or interview.
+- The project should cite the original dataset source and licence.
 
----
-
-## **✨ Key Features**  
-
-- **Total Sales**: $2.3M with a profit margin of 12.5%.  
-- **Shipping Efficiency Analysis**: Insights into delay rates by shipping mode.  
-- **Regional Performance**: Sales distribution across four regions.  
-- **Quarterly Trends**: Detailed sales trends from Q1 2014 to Q4 2017.  
-
----
-
-## **🛠️ Tools and Technologies**  
-
-- **Google Looker Studio**: Interactive data visualization.  
-- **MS Excel**: Data cleaning and preprocessing.  
----
-
-## **📊 Data Source**  
-
-The dataset includes attributes such as:  
-- Order ID, Order Date, Ship Mode  
-- Customer Details (ID, Name, Segment, Region)  
-- Product Category, Sub-Category  
-- Sales, Profit, Quantity, Discount  
+## Recommended improvements
+1. Document the dataset source, licence, date range, and row-level grain.
+2. Add a data dictionary and an Excel/SQL data-quality check.
+3. Define shipping delay, on-time delivery, and average-order-value formulas explicitly.
+4. Reconcile every report KPI with the source workbook.
+5. Add dashboard screenshots with descriptive filenames and explain the intended business action for each insight.
 
 ---
-
-## **📈 Dashboard Insights**  
-
-### **1. Sales Performance**  
-- Total sales: **$2.3M**  
-- Leading region: **West (31.6%)**  
-- Top segment: **Consumers (50.4%)**  
-
-### **2. Shipping Analysis**  
-- Standard Class contributes the highest revenue but has a 60% delay rate.  
-- First Class and Same Day modes achieve 100% on-time delivery.  
-
-### **3. Customer Trends**  
-- 793 unique customers with an average sales/order of **$229.9**.  
-
-Access the dashboard using the following link:  
-**[ShipFast Dashboard](https://lookerstudio.google.com/reporting/38ac88af-3184-45f8-9644-e306854f714d)**  
-
-
+**Author:** Vikant Kumar
+**Domain:** Retail analytics / shipping performance
